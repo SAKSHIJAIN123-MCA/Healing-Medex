@@ -12,15 +12,34 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+/*@media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
 }
-
+*/
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Swiper Navigation Arrow Background */
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: #45D1B6 !important;
+  border-radius: 9999px; /* fully rounded circle */
+  width: 40px !important;
+  height: 40px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Arrow icon color (optional) */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  color: white !important;
+  font-size: 16px !important;
 }
